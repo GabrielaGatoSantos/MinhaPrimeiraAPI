@@ -12,9 +12,9 @@ public class UsuarioController : ControllerBase
     {
         var usuario = new Usuario
         {
-            Nome = "Samuka",
-            Email = "samuka@gmail.com",
-            Idade = 10,
+            Nome = "Gabi",
+            Email = "gabi@gmail.com",
+            Idade = 25,
         };
 
         return usuario;
